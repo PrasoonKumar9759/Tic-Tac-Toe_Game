@@ -43,9 +43,31 @@ footer{
     align-items: center;
 }
 #reset{
+    margin: 20px;
     padding: 1rem;
     font-size: 1.25rem;
     border-radius: 1rem;
     background-color: #EFA00B;
    
+}
+#newgame{
+    margin: 20px;
+    padding: 1rem;
+    font-size: 1.25rem;
+    border-radius: 1rem;
+    background-color: #EFA00B;
+}
+
+.msg-conatainer{
+    display: flex;
+    justify-content: center;
+    height:6vmin;
+}
+.msg{
+    margin-top:10px ;
+    font-size: 3vmin;
+    color: #FCB07E;
+}
+.hide{
+    display: none;
 }
